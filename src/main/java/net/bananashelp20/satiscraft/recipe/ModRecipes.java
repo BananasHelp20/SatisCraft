@@ -15,18 +15,6 @@ public class ModRecipes {
     public static final DeferredRegister<RecipeType<?>> TYPES =
             DeferredRegister.create(Registries.RECIPE_TYPE, SatisCraft.MOD_ID);
 
-    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<ForgeRecipe>> FORGE_SERIALIZER =
-            SERIALIZERS.register("forge", ForgeRecipe.Serializer::new);
-
-    public static final DeferredHolder<RecipeType<?>, RecipeType<ForgeRecipe>> FORGE_TYPE =
-            TYPES.register("forge", () -> new RecipeType<ForgeRecipe>() {
-                @Override
-                public String toString() {
-                    return "forge";
-                }
-            }
-    );
-
 
     public static void register(IEventBus eventBus) {
         SERIALIZERS.register(eventBus);

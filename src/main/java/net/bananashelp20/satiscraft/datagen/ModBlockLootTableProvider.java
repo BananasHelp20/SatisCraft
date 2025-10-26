@@ -27,51 +27,6 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
-        dropSelf(ModBlocks.DAMASK_BLOCK.get());
-        dropSelf(ModBlocks.SCRAP_BLOCK.get());
-        dropSelf(ModBlocks.INANISIUM_BLOCK.get());
-        dropSelf(ModBlocks.IGNISIUM_BLOCK.get());
-        dropSelf(ModBlocks.REINFORCED_IRON_BLOCK.get());
-        dropSelf(ModBlocks.SCRAP_IRON_BLOCK.get());
-        dropSelf(ModBlocks.OVERGROWN_BLOCK.get());
-        dropSelf(ModBlocks.MORSIUM_BLOCK.get());
-        dropSelf(ModBlocks.SOMNIUM_BLOCK.get());
-        dropSelf(ModBlocks.VULNUSIUM_BLOCK.get());
-        dropSelf(ModBlocks.PULSITE_BLOCK.get());
-        dropSelf(ModBlocks.CARBON_STEEL_BLOCK.get());
-        dropSelf(ModBlocks.STEEL_BLOCK.get());
-        dropSelf(ModBlocks.ELECTRIUM_BLOCK.get());
-        dropSelf(ModBlocks.TAIFUNITE_BLOCK.get());
-        dropSelf(ModBlocks.DEVELOPIUM_BLOCK.get());
-        dropSelf(ModBlocks.FORGE.get());
-        dropSelf(ModBlocks.INFUSION_TABLE.get());
-        dropWhenSilkTouch(ModBlocks.ANCIENT_SWORD_STAND.get());
-        dropOther(ModBlocks.ANCIENT_SWORD_STAND.get(), ModItems.RUSTY_CLAYMORE.get());
-
-        //ores
-        dropOther(ModBlocks.RUBY_END_ORE.get(), ModItems.RUBY_GEMSTONE.get());
-        dropOther(ModBlocks.RUBY_NETHER_ORE.get(), ModItems.RUBY_GEMSTONE.get());
-        dropOther(ModBlocks.RUBY_STONE_ORE.get(), ModItems.RUBY_GEMSTONE.get());
-        dropOther(ModBlocks.RUBY_DEEPSLATE_ORE.get(), ModItems.RUBY_GEMSTONE.get());
-        dropOther(ModBlocks.RUBY_OBSIDIAN_ORE.get(), ModItems.RUBY_GEMSTONE.get());
-
-        dropOther(ModBlocks.AMETHYST_END_ORE.get(), ModItems.AMETHYST_GEMSTONE.get());
-        dropOther(ModBlocks.AMETHYST_NETHER_ORE.get(), ModItems.AMETHYST_GEMSTONE.get());
-        dropOther(ModBlocks.AMETHYST_STONE_ORE.get(), ModItems.AMETHYST_GEMSTONE.get());
-        dropOther(ModBlocks.AMETHYST_DEEPSLATE_ORE.get(), ModItems.AMETHYST_GEMSTONE.get());
-        dropOther(ModBlocks.AMETHYST_OBSIDIAN_ORE.get(), ModItems.AMETHYST_GEMSTONE.get());
-
-        dropOther(ModBlocks.AMBER_END_ORE.get(), ModItems.AMBER_GEMSTONE.get());
-        dropOther(ModBlocks.AMBER_NETHER_ORE.get(), ModItems.AMBER_GEMSTONE.get());
-        dropOther(ModBlocks.AMBER_STONE_ORE.get(), ModItems.AMBER_GEMSTONE.get());
-        dropOther(ModBlocks.AMBER_DEEPSLATE_ORE.get(), ModItems.AMBER_GEMSTONE.get());
-        dropOther(ModBlocks.AMBER_OBSIDIAN_ORE.get(), ModItems.AMBER_GEMSTONE.get());
-
-        dropOther(ModBlocks.JADE_END_ORE.get(), ModItems.JADE_GEMSTONE.get());
-        dropOther(ModBlocks.JADE_NETHER_ORE.get(), ModItems.JADE_GEMSTONE.get());
-        dropOther(ModBlocks.JADE_STONE_ORE.get(), ModItems.JADE_GEMSTONE.get());
-        dropOther(ModBlocks.JADE_DEEPSLATE_ORE.get(), ModItems.JADE_GEMSTONE.get());
-        dropOther(ModBlocks.JADE_OBSIDIAN_ORE.get(), ModItems.JADE_GEMSTONE.get());
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {

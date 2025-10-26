@@ -1,8 +1,6 @@
 package net.bananashelp20.satiscraft.screen;
 
 import net.bananashelp20.satiscraft.SatisCraft;
-import net.bananashelp20.satiscraft.screen.custom.ForgeMenu;
-import net.bananashelp20.satiscraft.screen.custom.InfusionTableMenu;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.MenuType;
@@ -16,9 +14,6 @@ import java.util.function.Supplier;
 
 public class ModMenuTypes {
     public static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, SatisCraft.MOD_ID);
-
-    public static final Supplier<MenuType<ForgeMenu>> FORGE_MENU = registerMenuType("forge_menu", ForgeMenu::new);
-    public static final Supplier<MenuType<InfusionTableMenu>> INFUSION_TABLE_MENU = registerMenuType("infusion_table_menu", InfusionTableMenu::new);
 
     private static <T extends AbstractContainerMenu>DeferredHolder<MenuType<?>, MenuType<T>> registerMenuType(String name, IContainerFactory<T> factory) {
         return MENUS.register(name, () -> IMenuTypeExtension.create(factory));

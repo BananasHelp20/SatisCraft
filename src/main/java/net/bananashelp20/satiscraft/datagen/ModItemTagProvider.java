@@ -20,7 +20,5 @@ public class ModItemTagProvider extends ItemTagsProvider {
 //        tag(ModTags.Items.TRANSFORMABLE_ITEMS)
 //
 //        ;
-
-
     }
 }

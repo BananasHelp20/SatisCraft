@@ -6,8 +6,6 @@ import net.bananashelp20.satiscraft.block.entity.ModBlockEntities;
 import net.bananashelp20.satiscraft.item.ModItems;
 import net.bananashelp20.satiscraft.recipe.ModRecipes;
 import net.bananashelp20.satiscraft.screen.ModMenuTypes;
-import net.bananashelp20.satiscraft.screen.custom.ForgeScreen;
-import net.bananashelp20.satiscraft.screen.custom.InfusionTableScreen;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import org.slf4j.Logger;
 
@@ -82,8 +80,6 @@ public class SatisCraft {
 
         @SubscribeEvent
         public static void registerScreens(RegisterMenuScreensEvent event) {
-            event.register(ModMenuTypes.FORGE_MENU.get(), ForgeScreen::new);
-            event.register(ModMenuTypes.INFUSION_TABLE_MENU.get(), InfusionTableScreen::new);
         }
     }
 }
